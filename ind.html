@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Livestock Development Board</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container-fluid sticky-top">
+        <header class="header-top py-3 border-bottom bg-dark text-white ">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center">
+                            <img src=" " alt="KLDB Logo" class="logo me-3">
+                            <div>
+                                <h5 class="mb-0 text-primary-dark">Kerala Livestock Development Board</h5>
+                                <small class="text-muted">Government of Kerala</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-end">
+                            <div class="search-box position-relative">
+                                <input type="search" class="form-control search-icon" placeholder="Search...">
+                                <i class="fas fa-search position-absolute"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand sticky-top navbar-dark bg-dark overlay-navbar">
+            <div class="container fluid">     
+                <div class="navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav m-auto flex-wrap gap-4"> 
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="aboutus.html" id="aboutDropdown" role="button" data-bs-toggle="dropdown">
+                                About Us
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                                <li><a class="dropdown-item" href="who-we-are.html">Who We Are</a></li>
+                                <li><a class="dropdown-item" href="mission.html">Mission & Vision</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="history.html">Our History</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link dropdown-toggle" href="downloads.html" id="downloadsDropdown" role="button" data-bs-toggle="dropdown">Downloads</a>
+                             <ul class="dropdown-menu" aria-labelledby="downloadsDropdown">
+                                <li><a class="dropdown-item" href="gos.html">GO's</a></li>
+                                <li><a class="dropdown-item" href="tender.html">Tenders</a></li>
+                                <li><a class="dropdown-item" href="recruitment.html">Recruitment</a></li>
+                                <li><a class="dropdown-item" href="sired.html">Sire Directory</a></li>
+                                <li><a class="dropdown-item" href="reports.html">Reports and Publications</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="calg.html">CALG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="rti.html">RTI</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="board.html">Board</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="training.html">Training</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+<!-- Carousel -->
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+        <img src="10.jpg" class="d-block w-100" alt="img1">
+      <div class="carousel-caption d-none d-md-block">
+        <div>
+          <h2>Excellence in Livestock Development</h2>
+          <p>Building a sustainable future for Kerala's livestock industry</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+        <img src="11.jpg" class="d-block w-100" alt="img1">
+      <div class="carousel-caption d-none d-md-block">
+        <div>
+          <h2>Quality Breeding Services</h2>
+          <p>Advanced genetic improvement programs for better livestock</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+        <img src="7.jpg" class="d-block w-100" alt="img1">
+      <div class="carousel-caption d-none d-md-block">
+        <div>
+          <h2>Comprehensive Veterinary Care</h2>
+          <p>Expert healthcare services for your livestock</p>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- Carousel Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" title="Previous slide">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" title="Next slide">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+  
+  <!-- Carousel Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" title="Slide 1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" title="Slide 2"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" title="Slide 3"></button>
+  </div>
+</div>
+
+<!--About Us Section-->
+<section class="about-us py-5">
+    <div class="container">
+        <h3>About Us</h3>
+        <p>The Kerala Livestock Development Board Ltd. was established in the year 1976.Advent of the Kerala Livestock Development Board (KLDB) could be traced back to the amalgamation of the Indo Swiss Project, Kerala (ISPK) and the Bull Station, Dhoni of the Dairy Development Department during 1976.The Kerala Livestock Development and Milk Marketing Board (KLD&MMB) which was formed during that year was later bifurcated into the Kerala Co-operative Milk Marketing Federation (KCMMF) and the Kerala Livestock Development Board (KLDB), a fully Government owned company during the year 1983.</p>
+        <a href="about.html" class="btn btn-primary mt-3">Read More</a>
+    </div>
+    <div class="container mt-5 ">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">What's New</h5>
+                        <p class="card-text">Launch of Advanced Breeding Program 2024</p>
+                        <i class=" fas fa-calendar" ></i> December 10, 2024 <br><br>
+                        <p class="card-text">Launch of Advanced Breeding Program 2024</p>
+                        <i class=" fas fa-calendar" ></i> December 10, 2024 <br><br>
+                        <p class="card-text">Launch of Advanced Breeding Program 2024</p>
+                        <i class=" fas fa-calendar" ></i> December 10, 2024<br><br>
+                        <a href="#" class="btn btn-primary">View All Updates</a>
+                    </div>
+                </div>                 
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Press Release</h5>
+                        <div class="container row">
+                            <div class="container col-1">
+                                <i class=" fas fa-sticky-note" ></i>     
+                            </div>   
+                            <div class="container col-11">          
+                                <p class="card-text">Launch of Advanced Breeding Program 2024</p>                                    
+                                <i class=" fas fa-calendar" ></i> December 10, 2024<br><br>           
+                            </div>
+                            <div class="container col-1">
+                                <i class=" fas fa-sticky-note" ></i>     
+                            </div>   
+                            <div class="container col-11">          
+                                <p class="card-text">Launch of Advanced Breeding Program 2024</p>                                    
+                                <i class=" fas fa-calendar" ></i> December 10, 2024<br><br>           
+                            </div>
+                            <div class="container col-1">
+                                <i class=" fas fa-sticky-note" ></i>     
+                            </div>   
+                            <div class="container col-11">          
+                                <p class="card-text">Launch of Advanced Breeding Program 2024</p>                                    
+                                <i class=" fas fa-calendar" ></i> December 10, 2024<br><br>           
+                            </div>
+                            <a href="#" class="btn btn-primary">View All Press Releases</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+</section>
+<!-- Green Fodder-->
+ <section class="fodder py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h4>GREEN FODDER</h4>
+                <h6>SPECIFICALLY TO FEED DOMESTICATED LIVESTOCKS</h6>
+                <span class="d-flex align-items-center">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Have rich source of nutrients</span>
+                </span><br>
+                <span class="d-flex align-items-center">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Highly palatable and digestible</span>
+                </span><br>
+                <span class="d-flex align-items-center">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Helps in maintaining good health</span>
+                </span><br>
+                <span class="d-flex align-items-center">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Improves breeding efficiency of animals</span>
+                </span><br>
+                <span class="d-flex align-items-center">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Pesticides free</span>
+                </span><br>
+            </div>
+            <div class="col-md-6">
+                <div class="container">
+                    <div class="row g-1">
+                        <div class="col-md-4">
+                            <img src="1.jpg" class="img-fluid img-tl-rounded" alt="Description 1">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="2.jpg" class="img-fluid" alt="Description 2">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="9.jpg" class="img-fluid img-tr-rounded" alt="Description 3">
+                        </div>
+                    </div>                    
+                    <div class="row g-1">
+                        <div class="col-md-4">
+                            <img src="7.jpg" class="img-fluid" alt="Description 4">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="5.jpg" class="img-fluid" alt="Description 5">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="10.jpg" class="img-fluid" alt="Description 6">
+                        </div>
+                    </div>
+                    <div class="row g-1" >
+                        <div class="col-md-4">
+                            <img src="4.jpg" class="img-fluid img-bl-rounded" alt="Description 4">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="8.jpg" class="img-fluid" alt="Description 5">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="6.jpg" class="img-fluid img-br-rounded" alt="Description 6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+ </section>
+<!-- Our Programmes Section -->
+<section class="our-programmes py-5">
+    <div class="container">
+        <h3 class="text-center mb-5">Our Programmes</h3>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">   
+                            <img src="1.jpg" alt="Bovine Breeding" class="img-fluid">
+                            <h6 class="text-center">NATIONAL PROJECT FOR BOVINE BREEDING</h6>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>With a view to cover the entire breedable cattle of the state through AI programme, using frozen semen, the Government of India is Sponsoring National Project for Bovine Breeding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">   
+                            <img src="2.jpg" alt="Dairy Development" class="img-fluid">
+                            <h6 class="text-center">DAIRY DEVELOPMENT PROGRAMME</h6>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Supporting dairy farmers with modern breeding techniques and veterinary care to improve productivity and sustainability across Kerala's dairy sector.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">   
+                            <img src="3.jpg" alt="Genetic Improvement" class="img-fluid">
+                            <h6 class="text-center">GENETIC IMPROVEMENT SERVICES</h6>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Advanced breeding programs aimed at improving livestock genetics through scientific selection and modern reproductive technologies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+                    
+ <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row g-5 mb-5">
+            <!-- Brand Section -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="fw-bold mb-3">Kerala Livestock Development Board</h5>
+                <p class="opacity-75">Pioneering excellence in livestock development since 1976, serving farmers across Kerala with innovative breeding programs.</p>
+                <div class="mt-3">
+                    <a href="#" class="btn btn-outline-light btn-sm px-3 me-2 rounded-pill"><i class="fas fa-globe me-1"></i>Visit Site</a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h6 class="fw-bold mb-4 text-uppercase text-light">Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="about.html" class="text-white text-decoration-none fw-medium link-hover">About Us</a></li>
+                    <li class="mb-2"><a href="news.html" class="text-white text-decoration-none fw-medium link-hover">News & Events</a></li>
+                    <li class="mb-2"><a href="trainingprog.html" class="text-white text-decoration-none fw-medium link-hover">Training Programs</a></li>
+                    <li class="mb-2"><a href="gallery.html" class="text-white text-decoration-none fw-medium link-hover">Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h6 class="fw-bold mb-4 text-uppercase text-light">Contact Info</h6>
+                <div class="contact-item mb-3">
+                    <i class="fas fa-map-marker-alt"></i> Kerala Livestock Development Board, Mattuthavani, Thiruvananthapuram<br>
+                </div>
+                <div class="contact-item mb-3">
+                    <i class="fas fa-phone"></i> +91 471 2724040<br>
+                </div>
+                <div class="contact-item mb-3">
+                   <i class="fas fa-envelope"></i> info@kldb.kerala.gov.in
+                </div>
+            </div>
+
+            <!-- Social & Newsletter -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h6 class="fw-bold mb-4 text-uppercase text-light">Follow Us</h6>
+                <div class="social-links mb-4">
+                    <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p class="opacity-75 small">Stay connected for latest updates and announcements.</p>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-top border-secondary border-opacity-25 pt-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 opacity-75 small">&copy; 2026 Kerala Livestock Development Board. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for livestock excellence</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</html>

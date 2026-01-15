@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Flip Card</title>
+    <!-- Bootstrap CSS CDN link -->
+    <link href="cdn.jsdelivr.net" rel="stylesheet">
+    <!-- Custom CSS link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap 5 JS (include Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+<!-- Full Screen Carousel with Overlay -->
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner h-100">
+        <!-- Slide 1 -->
+        <div class="carousel-item active carousel-item-overlay h-100 position-relative">
+            <img src="10.jpg" class="d-block w-100 h-100" alt="img1" style="object-fit: cover; height: 100vh;">
+            
+            <!-- 50% Opacity Overlay Layer -->
+            <div class="carousel-overlay"><img src="111.jpg"></div>
+            
+            <!-- Centered Caption (Above Overlay) -->
+            <div class="carousel-caption position-relative top-50 start-50 translate-middle d-none d-md-block">
+                <div class="container text-center text-white">
+                    <h2 class="display-4 fw-bold mb-3">Excellence in Livestock Development</h2>
+                    <p class="lead w-75 mx-auto">Building a sustainable future for Kerala's livestock industry</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item carousel-item-overlay h-100 position-relative">
+            <img src="11.jpg" class="d-block w-100 h-100" alt="img2" style="object-fit: cover; height: 100vh;">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-caption position-relative top-50 start-50 translate-middle d-none d-md-block">
+                <div class="container text-center text-white">
+                    <h2 class="display-4 fw-bold mb-3">Quality Breeding Services</h2>
+                    <p class="lead w-75 mx-auto">Advanced genetic improvement programs for better livestock</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item carousel-item-overlay h-100 position-relative">
+            <img src="7.jpg" class="d-block w-100 h-100" alt="img3" style="object-fit: cover; height: 100vh;">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-caption position-relative top-50 start-50 translate-middle d-none d-md-block">
+                <div class="container text-center text-white">
+                    <h2 class="display-4 fw-bold mb-3">Comprehensive Veterinary Care</h2>
+                    <p class="lead w-75 mx-auto">Expert healthcare services for your livestock</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controls & Indicators -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+</div>
+
+    <!-- Controls & Indicators remain the same -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" title="Previous slide">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" title="Next slide">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" title="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" title="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" title="Slide 3"></button>
+    </div>
+</div>
+
+ <!-- Our Programmes Section -->
+        <div class="container-fluid">
+            <section class="our-programmes py-5">
+                <div class="container">
+                    <h3 class="text-center mb-5">Our Programmes</h3>
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-4">
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <img src="1.jpg" alt="Bovine Breeding" class="img-fluid">
+                                        <h6 class="text-center">NATIONAL PROJECT FOR BOVINE BREEDING</h6>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <p>
+                                            With a view to cover the entire breedable cattle of the state through AI programme, using
+                                            frozen semen, the Government of India is Sponsoring National Project for Bovine Breeding
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <img src="2.jpg" alt="Dairy Development" class="img-fluid">
+                                        <h6 class="text-center">DAIRY DEVELOPMENT PROGRAMME</h6>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <p>
+                                            Supporting dairy farmers with modern breeding techniques and veterinary care to
+                                            improve productivity and sustainability across Kerala's dairy sector.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <img src="3.jpg" alt="Genetic Improvement" class="img-fluid">
+                                        <h6 class="text-center">GENETIC IMPROVEMENT SERVICES</h6>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <p>
+                                            Advanced breeding programs aimed at improving livestock genetics through scientific
+                                            selection and modern reproductive technologies.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+<!-- Bootstrap JS CDN link (optional, for some components) -->
+<script src="cdn.jsdelivr.net"></script>
+</body>
+</html>
+
+
+
+ 
